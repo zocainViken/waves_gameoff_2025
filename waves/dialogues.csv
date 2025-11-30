@@ -1,0 +1,204 @@
+id,language,character,text,next_id
+boss_intro,fr,Gardien Ancestral,Mortel! Tu as osé réveiller les autels interdits!,boss_threat
+boss_threat,fr,Gardien Ancestral,Mes pouvoirs élémentaires vont t'anéantir ! Prépare-toi à périr!,boss_summon
+boss_summon,fr,Gardien Ancestral,Éveille-toi... mon champion ! Détruis cet intrus!,end
+altar_found,fr,Système,Un autel ancien émerge des ténèbres...,altar_choice
+altar_choice,fr,Système,Approchez-vous et puisez dans son pouvoir...,end
+heal_altar,fr,Esprit de Vie,Que la vitalité coule dans vos veines !,end
+upgrade_altar,fr,Esprit du Progrès,Votre pouvoir grandit !,end
+element_altar,fr,Esprit Élémentaire,Un nouvel élément vous est révélé...,end
+
+boss_intro,en,Ancient Guardian,Mortal! you dare awaken the forbidden altars!,boss_threat
+boss_threat,en,Ancient Guardian,My elemental powers will annihilate you! Prepare to perish!,boss_summon
+boss_summon,en,Ancient Guardian,Awaken... my champion! Destroy this intruder!,end
+boss_warning,fr,Système,L'air devient lourd... Le Boss approche!,end
+boss_defeated,fr,Système,Victoire! Le Boss est vaincu! Passage au niveau suivant...,end
+upgrade_success,fr,Système,Amélioration acquise!,end
+not_enough_money,fr,Système,Pas assez d'argent pour cet achat...,end
+boss_intro,fr,Gardien,Un boss apparaît ! Préparons-nous au combat!,end
+forest_intro,fr,Narrateur,Bienvenue dans la Forêt Élémentaire... Les esprits de la nature vous observent.,end
+water_intro,fr,Narrateur,Plongez dans les profondeurs de l'Océan... Les créatures marines vous guettent.,end
+ground_intro,fr,Narrateur,Les Terres Arides... Un désert où la survie est un combat perpétuel.,end
+lava_intro,fr,Narrateur,Le Volcan Enflammé... La chaleur est insupportable! Mais le trésor en vaut la peine.,end
+final_boss_intro,fr,Gardien Suprême,Enfin! Nous nous rencontrons... Préparez-vous à votre dernier combat!,end
+
+
+
+
+sylphara_intro,fr,Sylphara,Tu oses fouler mon domaine! petit mortel ?,sylphara_taunt1
+sylphara_taunt1,fr,Sylphara,La forêt te déteste déjà… Elle se souvient de ceux qui l’ont trahie.,sylphara_attack1
+sylphara_attack1,fr,Sylphara,Tu cherches à me vaincre ? Les autres ont essayé. Leurs os nourrissent maintenant mes roses.,sylphara_combat
+sylphara_combat,fr,Sylphara,Goûte à l’étreinte de la forêt !,sylphara_weak
+sylphara_weak,fr,Sylphara,Tes pas sont lourds… Comme ceux des traîtres.,sylphara_defeat
+sylphara_defeat,fr,Sylphara,La… la forêt… redevient verte…,end
+
+nerezzar_intro,fr,Nerezzar,L’océan ne pardonne pas. Pourquoi le devrais-je ?,nerezzar_taunt1
+nerezzar_taunt1,fr,Nerezzar,Tes cris ne porteront pas jusqu’à la surface.,nerezzar_attack1
+nerezzar_attack1,fr,Nerezzar,Laisse-toi emporter ! La mer réclame ce qui lui appartient !,nerezzar_weak
+nerezzar_weak,fr,Nerezzar,Tu coules… comme les autres.,nerezzar_defeat
+nerezzar_defeat,fr,Nerezzar,Les vagues… s’apaisent…,end
+
+zephyrix_intro,fr,Zephyrix,Le ciel est mon royaume. Et aujourd’hui... il sera ta tombe.,zephyrix_taunt1
+zephyrix_taunt1,fr,Zephyrix,Tu oses défier le maître des vents ?,zephyrix_attack1
+zephyrix_attack1,fr,Zephyrix,Goûte à la colère des cieux !,zephyrix_weak
+zephyrix_weak,fr,Zephyrix,Tes prières ne monteront pas jusqu’au ciel.,zephyrix_defeat
+zephyrix_defeat,fr,Zephyrix,Le vent… s’arrête…,end
+
+ignarion_intro,fr,Ignarion,Tout doit brûler…,ignarion_taunt1
+ignarion_taunt1,fr,Ignarion,Pour renaître de ses cendres.,ignarion_attack1
+ignarion_attack1,fr,Ignarion,Brûle ! Comme tout le reste !,ignarion_weak
+ignarion_weak,fr,Ignarion,Tes cris alimentent les flammes.,ignarion_defeat
+ignarion_defeat,fr,Ignarion,Les flammes… s’éteignent…,end
+
+
+
+
+# Répliques aléatoires pendant le combat
+sylphara_random1,fr,Sylphara,Les fleurs que tu écrases sous tes pieds… Elles pleurent.,sylphara_combat
+sylphara_random2,fr,Sylphara,Tu crois être un héros ? Les héros meurent seuls dans les bois.,sylphara_combat
+nerezzar_random1,fr,Nerezzar,Les vagues effacent tout. Même les souvenirs.,nerezzar_combat
+nerezzar_random2,fr,Nerezzar,Tu sais pourquoi les noyés sourients ? Parce qu’ils ont enfin compris.,nerezzar_combat
+zephyrix_random1,fr,Zephyrix,Le vent murmure ton nom… Il rit de ta faiblesse.,zephyrix_combat
+zephyrix_random2,fr,Zephyrix,Le ciel est un juge impitoyable. Et aujourd’hui... il t’a condamné.,zephyrix_combat
+ignarion_random1,fr,Ignarion,Les cendres sont pures. Toi... tu ne l’es pas.,ignarion_combat
+ignarion_random2,fr,Ignarion,Tu sens cette odeur ? C’est la tienne.,ignarion_combat
+
+
+player_intro,fr,Guerrier Éveillé,Je sens leur présence... Les esprits corrompus m'attendent.,player_warning
+player_warning,fr,Guerrier Éveillé,Mais je ne peux pas reculer. L'équilibre doit être restauré.,player_resolve
+player_resolve,fr,Guerrier Éveillé,Je suis le dernier Gardien. Je ne laisserai pas la Rupture tout détruire.,boss_intro
+
+
+Avant le Combat Final
+player_intro,fr,Guerrier Éveillé,Je sens leur présence... Les esprits corrompus m'attendent.,player_warning
+player_warning,fr,Guerrier Éveillé,Mais je ne peux pas reculer. L'équilibre doit être restauré.,player_resolve
+player_resolve,fr,Guerrier Éveillé,Je suis le dernier Gardien. Je ne laisserai pas la Rupture tout détruire.,boss_intro
+Pendant le Combat
+player_attack,fr,Guerrier Éveillé,Je dois contrôler cette puissance...,player_struggle
+player_struggle,fr,Guerrier Éveillé,La corruption me ronge... Mais je tiendrai bon !,player_weak
+player_weak,fr,Guerrier Éveillé,Je sens l'esprit me glisser des mains...,player_desperate
+player_desperate,fr,Guerrier Éveillé,Non ! Je ne deviendrai pas un monstre !,player_final
+
+
+
+boss_intro,fr,Gardien Suprême,Enfin... Tu es arrivé.,boss_taunt1
+boss_taunt1,fr,Gardien Suprême,Tu as survécu jusqu'ici, mais cela ne changera rien.,boss_taunt2
+boss_taunt2,fr,Gardien Suprême,Je suis l'avenir. Toi, tu n'es qu'un vestige du passé.,boss_attack1
+boss_attack1,fr,Gardien Suprême,Goûte à la puissance des cinq éléments !,boss_weak
+
+boss_random1,fr,Gardien Suprême,Tu vois ? Même toi... tu doutes.,boss_combat
+boss_random2,fr,Gardien Suprême,Tes esprits te trahissent... comme les miens m’ont trahi.,boss_combat
+boss_random3,fr,Gardien Suprême,L’équilibre est une prison. Je l’ai brisée pour vous libérer.,boss_combat
+boss_weak,fr,Gardien Suprême,Tu es plus fort que je ne le pensais...,boss_desperate
+boss_desperate,fr,Gardien Suprême,Mais cela ne suffira pas à me vaincre !,boss_final
+
+boss_defeat,fr,Gardien Suprême,C’est... impossible...,boss_end
+boss_end,fr,Gardien Suprême,Je... je ne suis qu’un homme...,end
+
+
+# Dialogues ambiants pour tous les niveaux
+player_intro,fr,Guerrier Éveillé,Je sens une étrange énergie ici...,end
+player_warning,fr,Guerrier Éveillé,Quelque chose me observe...,end  
+player_resolve,fr,Guerrier Éveillé,Je dois continuer... L'équilibre en dépend.,end
+player_attack,fr,Guerrier Éveillé,Les esprits s'agitent !,end
+player_struggle,fr,Guerrier Éveillé,La corruption est plus forte que je ne le pensais...,end
+player_weak,fr,Guerrier Éveillé,Je dois me concentrer... Les esprits deviennent incontrôlables.,end
+
+# Dialogues spécifiques à la forêt
+forest_ambient1,fr,Esprit de la Forêt,La forêt murmure des secrets anciens...,end
+forest_ambient2,fr,Esprit de la Forêt,Les arbres se souviennent de ceux qui sont passés avant toi...,end
+
+# Dialogues spécifiques à l'eau  
+water_ambient1,fr,Esprit de l'Eau,Les courants portent les échos du passé...,end
+water_ambient2,fr,Esprit de l'Eau,Les profondeurs cachent bien des mystères...,end
+
+# Dialogues spécifiques au désert
+ground_ambient1,fr,Esprit de la Terre,Le sable garde la mémoire des guerres oubliées...,end
+ground_ambient2,fr,Esprit de la Terre,Le vent du désert chante des chants antiques...,end
+
+# Dialogues spécifiques au volcan
+lava_ambient1,fr,Esprit du Feu,La lave coule comme le sang de la terre...,end
+lava_ambient2,fr,Esprit du Feu,La chaleur purifie tout sur son passage...,end
+
+# Dialogues spécifiques à l'antre du boss
+final_ambient1,fr,Écho Ancestral,L'air est lourd de pouvoir ici...,end
+final_ambient2,fr,Écho Ancestral,Les murs mêmes semblent vivants...,end
+
+
+# Dialogues de boss basés sur la santé
+sylphara_phase1,fr,Sylphara,La forêt saigne... mais elle n'est pas vaincue !,end
+sylphara_phase2,fr,Sylphara,Je sens mes forces diminuer... mais je me battrai jusqu'au bout !,end  
+sylphara_phase3,fr,Sylphara,La forêt... se meurt... C'est ma fin...,end
+
+nerezzar_phase1,fr,Nerezzar,Les vagues faiblissent... mais l'océan est infini !,end
+nerezzar_phase2,fr,Nerezzar,Je coule... mais je t'emporterai avec moi !,end
+nerezzar_phase3,fr,Nerezzar,Les abysses... m'appellent...,end
+
+zephyrix_phase1,fr,Zephyrix,Le vent faiblit... mais la tempête n'est pas finie !,end
+zephyrix_phase2,fr,Zephyrix,Le ciel se déchire... comme mon esprit !,end  
+zephyrix_phase3,fr,Zephyrix,Le dernier... souffle...,end
+
+ignarion_phase1,fr,Ignarion,Les flammes pâlissent... mais la braise est tenace !,end
+ignarion_phase2,fr,Ignarion,La chaleur baisse... mais la lave coule toujours !,end
+ignarion_phase3,fr,Ignarion,Les cendres... froides...,end
+
+boss_phase1,fr,Gardien Suprême,Ma puissance diminue... mais je ne suis pas vaincu !,end
+boss_phase2,fr,Gardien Suprême,L'équilibre vacille... comme mon corps !,end
+boss_phase3,fr,Gardien Suprême,La fin... approche...,end
+
+sylphara_intro,en,Sylphara,Dare you tread upon my domain! mortal?,sylphara_taunt1
+sylphara_taunt1,en,Sylphara,The forest already hates you... It remembers those who betrayed it.,sylphara_attack1
+sylphara_attack1,en,Sylphara,You seek to defeat me? Others have tried. Their bones now feed my roses.,sylphara_combat
+sylphara_combat,en,Sylphara,Taste the forest's embrace!,sylphara_weak
+sylphara_weak,en,Sylphara,Your steps are heavy... Like those of the traitors.,sylphara_defeat
+sylphara_defeat,en,Sylphara,The... the forest... turns green again...,end
+nerezzar_intro,en,Nerezzar,The ocean does not forgive. Why should I?,nerezzar_taunt1
+nerezzar_taunt1,en,Nerezzar,Your cries will not reach the surface.,nerezzar_attack1
+nerezzar_attack1,en,Nerezzar,Let yourself be carried away! The sea reclaims what is hers!,nerezzar_weak
+nerezzar_weak,en,Nerezzar,You sink... like the others.,nerezzar_defeat
+nerezzar_defeat,en,Nerezzar,The waves... calm down...,end
+zephyrix_intro,en,Zephyrix,The sky is my kingdom. And today... it will be your grave.,zephyrix_taunt1
+zephyrix_taunt1,en,Zephyrix,Dare you challenge the master of the winds?,zephyrix_attack1
+zephyrix_attack1,en,Zephyrix,Taste the wrath of the heavens!,zephyrix_weak
+zephyrix_weak,en,Zephyrix,Your prayers will not reach the sky.,zephyrix_defeat
+zephyrix_defeat,en,Zephyrix,The wind... stops...,end
+ignarion_intro,en,Ignarion,Everything must burn...,ignarion_taunt1
+ignarion_taunt1,en,Ignarion,To be reborn from its ashes.,ignarion_attack1
+ignarion_attack1,en,Ignarion,Burn! Like everything else!,ignarion_weak
+ignarion_weak,en,Ignarion,Your screams feed the flames.,ignarion_defeat
+ignarion_defeat,en,Ignarion,The flames... go out...,end
+
+sylphara_random1,en,Sylphara,The flowers you crush under your feet... They weep.,sylphara_combat
+sylphara_random2,en,Sylphara,You think you're a hero? Heroes die alone in the woods.,sylphara_combat
+nerezzar_random1,en,Nerezzar,The waves erase everything. Even memories.,nerezzar_combat
+nerezzar_random2,en,Nerezzar,Do you know why drowned people smile? Because they finally understood.,nerezzar_combat
+zephyrix_random1,en,Zephyrix,The wind whispers your name... It laughs at your weakness.,zephyrix_combat
+zephyrix_random2,en,Zephyrix,The sky is a merciless judge. And today... it has condemned you.,zephyrix_combat
+ignarion_random1,en,Ignarion,The ashes are pure. You are not.,ignarion_combat
+ignarion_random2,en,Ignarion,Do you smell that? It's yours.,ignarion_combat
+player_intro,en,Awakened Warrior,I sense their presence... The corrupted spirits await me.,player_warning
+player_warning,en,Awakened Warrior,But I cannot retreat. Balance must be restored.,player_resolve
+player_resolve,en,Awakened Warrior,I am the last Guardian. I will not let the Rupture destroy everything.,boss_intro
+# Before Final Battle
+player_intro,en,Awakened Warrior,I sense their presence... The corrupted spirits await me.,player_warning
+player_warning,en,Awakened Warrior,But I cannot retreat. Balance must be restored.,player_resolve
+player_resolve,en,Awakened Warrior,I am the last Guardian. I will not let the Rupture destroy everything.,boss_intro
+# During Combat
+player_attack,en,Awakened Warrior,I must control this power...,player_struggle
+player_struggle,en,Awakened Warrior,The corruption gnaws at me... But I will hold on!,player_weak
+player_weak,en,Awakened Warrior,I feel the spirit slipping from my grasp...,player_desperate
+player_desperate,en,Awakened Warrior,No! I will not become a monster!,player_final
+t
+boss_intro,en,Supreme Guardian,At last... You have arrived.,boss_taunt1
+boss_taunt1,en,Supreme Guardian,You have survived this far... but that changes nothing.,boss_taunt2
+boss_taunt2,en,Supreme Guardian,I am the future. You are but a relic of the past.,boss_attack1
+boss_attack1,en,Supreme Guardian,Taste the power of the five elements!,boss_weak
+# During Combat
+boss_random1,en,Supreme Guardian,You see? Even you doubt.,boss_combat
+boss_random2,en,Supreme Guardian,Your spirits betray you... just as mine betrayed me.,boss_combat
+boss_random3,en,Supreme Guardian,Balance is a prison. I shattered it to free you.,boss_combat
+boss_weak,en,Supreme Guardian,You are stronger than I thought...,boss_desperate
+boss_desperate,en,Supreme Guardian,But that will not be enough to defeat me!,boss_final
+# After Defeat
+boss_defeat,en,Supreme Guardian,This is... impossible...,boss_end
+boss_end,en,Supreme Guardian,I... I am but a man...,end
